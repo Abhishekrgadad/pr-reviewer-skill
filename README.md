@@ -2,7 +2,7 @@
 
 An AI coding assistant can use this skill to review a GitHub or Bitbucket pull request or a local Git branch. It compares the change with a branch you confirm, reads the relevant merged code, and writes an evidence-backed review in chat. A local review uses the assistant's existing Git and terminal access. There is no separate service or API key to configure.
 
-## Install in Codex
+## Install in Any Tool
 
 Clone this repository or download it from GitHub. From the root of the repository you want to review, copy the entire skill folder:
 
